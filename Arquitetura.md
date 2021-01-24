@@ -24,7 +24,7 @@ Todas as dívidas técnicas deverão ser registradas no board respectivo para se
 
 
 **5.4 Serviços REST**  
-Na aplicação temos vários tipos de comunicação, mas a principal continuará sendo através de serviços REST e por conta disso, definimos alguns padrões para a exposição desses endpoints
+Na aplicação temos vários tipos de comunicação, mas a principal continuará sendo através de serviços REST e por conta disso, definimos alguns padrões para a exposição desses endpoints  
 
 Todas as urls devem ser composta por: ${protocolo}://{dominio}/api/{versao}/{recurso}
 OBS: O recurso deve ser separado por hífen caso seja mais de uma palavra
